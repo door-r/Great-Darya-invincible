@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Даша Гонгало — Главная</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px; background: #f9f9f9; color: #333; }
+        .card { background: white; padding: 25px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        h1, h2 { color: #2c5282; }
+        .photo-menu { display: flex; gap: 15px; flex-wrap: wrap; margin: 20px 0; }
+        .photo-menu a { text-align: center; width: 230px; text-decoration: none; color: #2b6cb0; font-weight: bold; }
+        .photo-menu img { width: 100%; height: 150px; object-fit: cover; border-radius: 8px; border: 2px solid #2c5282; display: block; margin-bottom: 5px; }
+        a { color: #2b6cb0; text-decoration: none; font-weight: bold; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+<div class="card">
+    <h1>Привет! Я Даша Гонгало</h1>
+    <p>Мне 15 лет, я учусь в 10 «А» классе. Это мой личный сайт, сделанный для урока информатики.</p>
+    <p>Здесь я рассказала немного о себе, своих увлечениях, любимых занятиях и планах на будущее.</p>
+
+    <h2>Коротко обо мне:</h2>
+    <ul>
+        <li>живу и учусь в 10 классе;</li>
+        <li>люблю проводить время с друзьями и слушать музыку;</li>
+        <li>интересуюсь творчеством, спортом и созданием сайтов;</li>
+        <li>всегда стараюсь узнавать что-то новое.</li>
+    </ul>
+
+    <h2>Разделы моего сайта (нажми на фото для перехода):</h2>
+    <!-- Гиперссылки по фото на 1, 2 и 3 страницы как на схеме с доски -->
+    <div class="photo-menu">
+        <a href="hobby.html">
+            <!-- Если захочешь своё фото, замени ссылку в src на имя файла, например photo1.jpg -->
+            <img src="https://unsplash.com" alt="Мои увлечения">
+            1. Мои увлечения
+        </a>
+
+        <a href="schedule.html">
+            <img src="https://unsplash.com" alt="Мой распорядок">
+            2. Мой день и учёба
+        </a>
+
+        <a href="facts.html">
+            <img src="https://unsplash.com" alt="Факты обо мне">
+            3. Факты и мечты
+        </a>
+    </div>
+
+    <h3>Текстовая навигация по страницам:</h3>
+    <ul>
+        <li><a href="hobby.html">Страница 1: Мои увлечения и хобби</a></li>
+        <li><a href="schedule.html">Страница 2: Мой распорядок дня (таблица)</a></li>
+        <li><a href="facts.html">Страница 3: Интересные факты обо мне</a></li>
+    </ul>
+</div>
+</body>
+</html>
